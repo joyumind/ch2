@@ -1,0 +1,4 @@
+- **Backend:** PHP .
+- **Database:** MySQL .
+- **Frontend:** HTML + CSS + JS .
+- **Styling:** Font Awesome للأيقونات، و Google Fonts لخط "Cairo" المميز.

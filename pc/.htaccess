@@ -1,0 +1,19 @@
+# إظهار الأخطاء في التطوير (أخفيها في الإنتاج)
+php_flag display_errors off
+php_value error_reporting 32767
+php_value error_log error.log
+
+# السماح بملفات PHP
+AddHandler application/x-httpd-php .php
+
+# ضبط الترميز
+AddDefaultCharset UTF-8
+
+# حماية الملفات الحساسة
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# تعطيل استعراض المجلدات
+Options -Indexes

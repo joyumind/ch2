@@ -1,0 +1,21 @@
+Task: Implement Client Portal
+ Database Setup [/]
+ Add password_hash to Clients table
+ Authentication System [ ]
+ Update 
+auth.php
+ for dual-role sessions
+ Create client_login.php
+ Client Interface (UI) [ ]
+ Create client_dashboard.php
+ Create client_case_view.php (Read-only case tracker)
+ Staff Integration [ ]
+ Add password management in 
+clients.php
+ (for lawyers to set client passwords)
+ Verification [ ]
+ Test isolation between clients
+ Verify access control for staff-only pages
+
+Comment
+Ctrl+Alt+M

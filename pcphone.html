@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتب الأستاذة شريفة العمري | محاماة - مكناس</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Tajawal:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --black-bg: #050505;
+            --black-card: #0f0f0f;
+            --gold-primary: #d4af37;
+            --gold-gradient: linear-gradient(135deg, #d4af37, #f4d03f, #b8860b);
+            --text-gray: #a0a0a0;
+            --transition: all .4s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--black-bg);
+            color: #fff;
+        }
+
+        main.view-mobile {
+            max-width: 450px;
+            margin: auto;
+            min-height: 100vh;
+            border-left: 1px solid #1a1a1a;
+            border-right: 1px solid #1a1a1a;
+            padding-bottom: 120px;
+        }
+
+        /* Header */
+        .mobile-header {
+            padding: 40px 25px;
+            text-align: center;
+        }
+
+        .mobile-profile {
+            width: 100px;
+            height: 100px;
+            border: 2px solid var(--gold-primary);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--black-card);
+        }
+
+        .mobile-profile i {
+            font-size: 2.5rem;
+            color: var(--gold-primary);
+        }
+
+        /* Grid */
+        .app-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .app-card {
+            background: var(--black-card);
+            border: 1px solid #1a1a1a;
+            border-radius: 20px;
+            padding: 25px 15px;
+            text-align: center;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .app-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold-primary);
+        }
+
+        .app-card i {
+            font-size: 1.8rem;
+            background: var(--gold-gradient);
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .app-grid a:link {
+            text-decoration-line: none;
+            color: white;
+        }
+        .app-grid a:visited {
+            text-decoration-line: none;
+            color: var(--gold-primary);
+        }
+        .app-grid a:hover {
+            text-decoration-line: none; 
+            color: white;     
+        }
+
+        .app-card h4 {
+            font-size: .9rem;
+            font-weight: 600;
+        }
+
+        /* Bottom Nav */
+        nav.bottom-nav {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 400px;
+            height: 70px;
+            background: rgba(30,30,30,.85);
+            backdrop-filter: blur(15px);
+            border-radius: 35px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border: 1px solid rgba(255,255,255,.05);
+        }
+
+        .nav-item {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+        }
+
+        .nav-item.active {
+            color: var(--gold-primary);
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="view-mobile">
+
+    <header class="mobile-header">
+        <div class="mobile-profile">
+            <i class="fas fa-balance-scale"></i>
+        </div>
+        <h2 style="font-family: 'Cairo';">أ. شريفة العمري</h2>
+        <p style="color: var(--gold-primary); font-size: .8rem;">محامية بهيئة مكناس</p>
+    </header>
+
+    <section class="app-grid">
+        <a href="./pc/index.php" target="_self" rel="noopener noreferrer" class="hidden sm:inline-flex bg-gold text-navy px-5 py-2.5 rounded font-bold hover:bg-white transition-all duration-300 text-sm items-center gap-2 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5" aria-label="نسخة المكتب">
+            <div class="app-card"><i class="fas fa-desktop"></i><h4>نسخة المكتب</h4></div>
+        </a>
+        <a href="./phone/menu.php" target="_self" rel="noopener noreferrer" class="hidden sm:inline-flex bg-gold text-navy px-5 py-2.5 rounded font-bold hover:bg-white transition-all duration-300 text-sm items-center gap-2 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5" aria-label="نسخة الهاتف">
+            <div class="app-card"><i class="fas fa-mobile-alt"></i><h4>نسخة الهاتف</h4></div>
+        </a>
+        <a href="./index.html" target="_selfc:\xamppnew\htdocs\lawcharifah\admin" rel="noopener noreferrer" class="hidden sm:inline-flex bg-gold text-navy px-5 py-2.5 rounded font-bold hover:bg-white transition-all duration-300 text-sm items-center gap-2 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5" aria-label="الرئيسية">
+            <div class="app-card"><i class="fas fa-home"></i><h4> الرئيسية</h4></div>
+        </a>
+        <a href="https://wa.me/212690075275" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex bg-gold text-navy px-5 py-2.5 rounded font-bold hover:bg-white transition-all duration-300 text-sm items-center gap-2 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5" aria-label="استشارة فورية عبر واتساب">
+        <div class="app-card"><i class="fab fa-whatsapp"></i><h4>استشارة عبر واتساب</h4></div>
+        </a>
+    </section>
+
+</main>
+
+</body>
+</html>
+ 
